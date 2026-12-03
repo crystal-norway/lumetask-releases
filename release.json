@@ -1,24 +1,23 @@
 {
   "schema": 1,
-  "version": "1.11.0",
-  "versionCode": 15,
-  "publishedAt": "2026-11-18",
+  "version": "1.12.0",
+  "versionCode": 16,
+  "publishedAt": "2026-12-03",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.11.0.apk",
-  "path": "/downloads/LumeTask-1.11.0.apk",
-  "size": 12105911,
-  "sha256": "8089294bc594d39e614bd1699a189ced75cd83ba17024dc938e411f8f53e2067",
+  "filename": "LumeTask-1.12.0.apk",
+  "path": "/downloads/LumeTask-1.12.0.apk",
+  "size": 12160647,
+  "sha256": "f078e254e71daaca22c001eb57cf11dd8e9a3a972aa1e79d718713c34a53d6ac",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "新增管理员公告投送，可配置接收账号、日期、每日次数及启用状态。",
-    "支持交互内容卡片与自定义弹窗内容。",
-    "弹窗标题、正文、提示、按钮与无障碍文案均可远程编辑。",
-    "按北京时间限制每日次数，跨设备共享额度，重复请求不重复计次。"
+    "更新应用图标，适配自适应和系统主题图标。",
+    "新增后台版本检查、更新摘要弹窗与应用内下载进度。",
+    "安装前核对文件完整性、包名、版本和签名。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.11.0",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.11.0/LumeTask-1.11.0.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.12.0",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.12.0/LumeTask-1.12.0.apk"
   }
 }
