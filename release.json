@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "version": "1.12.1",
-  "versionCode": 17,
+  "version": "1.12.2",
+  "versionCode": 18,
   "publishedAt": "2026-12-03",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.12.1.apk",
-  "path": "/downloads/LumeTask-1.12.1.apk",
-  "size": 12145503,
-  "sha256": "bbd1947df2c5a8358544462231558ba3524e9f84d7f61912b07f82427d2c57f4",
+  "filename": "LumeTask-1.12.2.apk",
+  "path": "/downloads/LumeTask-1.12.2.apk",
+  "size": 12156791,
+  "sha256": "c5aa08cf8a23a6e4b1fc0dd5f94a26885987b70d4d2493cfae7d94a0a379fc23",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "修复启动器裁切后桌面图标过于贴边的问题，并统一彩色和系统主题图标的留白。"
+    "桌面图标更新为黑底计时器，配有浅色表身和琥珀色圆点。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.12.1",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.12.1/LumeTask-1.12.1.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.12.2",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.12.2/LumeTask-1.12.2.apk"
   }
 }
