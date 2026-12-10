@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "version": "1.12.2",
-  "versionCode": 18,
-  "publishedAt": "2026-12-03",
+  "version": "1.12.3",
+  "versionCode": 19,
+  "publishedAt": "2026-12-11",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.12.2.apk",
-  "path": "/downloads/LumeTask-1.12.2.apk",
-  "size": 12156791,
-  "sha256": "c5aa08cf8a23a6e4b1fc0dd5f94a26885987b70d4d2493cfae7d94a0a379fc23",
+  "filename": "LumeTask-1.12.3.apk",
+  "path": "/downloads/LumeTask-1.12.3.apk",
+  "size": 12071997,
+  "sha256": "0810be6edf7249fa33c4da07766daa9ea96a97c58f72a76f382c52359c7544b6",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "桌面图标更新为黑底计时器，配有浅色表身和琥珀色圆点。"
+    "Android 桌面图标换成 Pulse，默认黑底，可在设置中切换白底。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.12.2",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.12.2/LumeTask-1.12.2.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.12.3",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.12.3/LumeTask-1.12.3.apk"
   }
 }
