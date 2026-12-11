@@ -1,23 +1,22 @@
 {
   "schema": 1,
-  "version": "1.13.0",
-  "versionCode": 21,
+  "version": "1.13.1",
+  "versionCode": 22,
   "publishedAt": "2026-12-12",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.13.0.apk",
-  "path": "/downloads/LumeTask-1.13.0.apk",
+  "filename": "LumeTask-1.13.1.apk",
+  "path": "/downloads/LumeTask-1.13.1.apk",
   "size": 12497981,
-  "sha256": "c89577725c055f207d2a76fef43536739113c843b72b67fa35e983a107f5902d",
+  "sha256": "b0bdeba3b65f0094146e7eb38fc5d46d8097d57ae3631b04cbafd10e3c7a1697",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "计时分析 V3 统一四个分析页的筛选和摘要，底栏更名为「统计」。",
-    "合并时间预算、活动时间分析与活动关联详情，保留任务报表和六种工时明细维度。",
-    "修复时长分布和散点图坐标轴，新增分配趋势总览与矩阵全屏查看。"
+    "计时分析的活动筛选改用紧凑、自动换行的标签，支持搜索和大字号显示。",
+    "修复标签触控区域与多选提交。单选立即应用，多选点「完成」后应用。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.13.0",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.13.0/LumeTask-1.13.0.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.13.1",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.13.1/LumeTask-1.13.1.apk"
   }
 }
