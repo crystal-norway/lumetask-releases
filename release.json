@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "version": "1.13.1",
-  "versionCode": 22,
+  "version": "1.13.2",
+  "versionCode": 23,
   "publishedAt": "2026-12-12",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.13.1.apk",
-  "path": "/downloads/LumeTask-1.13.1.apk",
-  "size": 12497981,
-  "sha256": "b0bdeba3b65f0094146e7eb38fc5d46d8097d57ae3631b04cbafd10e3c7a1697",
+  "filename": "LumeTask-1.13.2.apk",
+  "path": "/downloads/LumeTask-1.13.2.apk",
+  "size": 12514365,
+  "sha256": "c7fdd126eebb7435b9f068c2653293b2de172c3dc3852b7b80bc4808ff2bbd4f",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "计时分析的活动筛选改用紧凑、自动换行的标签，支持搜索和大字号显示。",
-    "修复标签触控区域与多选提交。单选立即应用，多选点「完成」后应用。"
+    "计时分析的「一天的开始时间」改为单列紧凑滚轮，支持惯性吸附与跨午夜循环。",
+    "应用只提交最终吸附的整点；取消、遮罩或系统返回会丢弃临时选择。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.13.1",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.13.1/LumeTask-1.13.1.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.13.2",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.13.2/LumeTask-1.13.2.apk"
   }
 }
