@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "version": "1.12.4",
-  "versionCode": 20,
-  "publishedAt": "2026-12-11",
+  "version": "1.13.0",
+  "versionCode": 21,
+  "publishedAt": "2026-12-12",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.12.4.apk",
-  "path": "/downloads/LumeTask-1.12.4.apk",
-  "size": 12432445,
-  "sha256": "945ec44da97e0c4868427e4f4dbd622c010ae51a4c77afce52482252daae8984",
+  "filename": "LumeTask-1.13.0.apk",
+  "path": "/downloads/LumeTask-1.13.0.apk",
+  "size": 12497981,
+  "sha256": "c89577725c055f207d2a76fef43536739113c843b72b67fa35e983a107f5902d",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "底栏「任务统计」直接打开新版计时分析，支持计时趋势、项目分配和时间节律。",
-    "支持自定义日期范围和日界线，新增四种周热力图统计口径、圆形时间分布及格子详情。",
-    "原任务指标与项目计时图表可在右上角「任务报表」查看。"
+    "计时分析 V3 统一四个分析页的筛选和摘要，底栏更名为「统计」。",
+    "合并时间预算、活动时间分析与活动关联详情，保留任务报表和六种工时明细维度。",
+    "修复时长分布和散点图坐标轴，新增分配趋势总览与矩阵全屏查看。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.12.4",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.12.4/LumeTask-1.12.4.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.13.0",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.13.0/LumeTask-1.13.0.apk"
   }
 }
