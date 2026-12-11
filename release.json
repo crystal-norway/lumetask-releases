@@ -1,21 +1,23 @@
 {
   "schema": 1,
-  "version": "1.12.3",
-  "versionCode": 19,
+  "version": "1.12.4",
+  "versionCode": 20,
   "publishedAt": "2026-12-11",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.12.3.apk",
-  "path": "/downloads/LumeTask-1.12.3.apk",
-  "size": 12071997,
-  "sha256": "0810be6edf7249fa33c4da07766daa9ea96a97c58f72a76f382c52359c7544b6",
+  "filename": "LumeTask-1.12.4.apk",
+  "path": "/downloads/LumeTask-1.12.4.apk",
+  "size": 12432445,
+  "sha256": "945ec44da97e0c4868427e4f4dbd622c010ae51a4c77afce52482252daae8984",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "Android 桌面图标换成 Pulse，默认黑底，可在设置中切换白底。"
+    "底栏「任务统计」直接打开新版计时分析，支持计时趋势、项目分配和时间节律。",
+    "支持自定义日期范围和日界线，新增四种周热力图统计口径、圆形时间分布及格子详情。",
+    "原任务指标与项目计时图表可在右上角「任务报表」查看。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.12.3",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.12.3/LumeTask-1.12.3.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.12.4",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.12.4/LumeTask-1.12.4.apk"
   }
 }
