@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "version": "1.14.0",
-  "versionCode": 24,
+  "version": "1.14.1",
+  "versionCode": 25,
   "publishedAt": "2026-12-14",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.14.0.apk",
-  "path": "/downloads/LumeTask-1.14.0.apk",
-  "size": 12579901,
-  "sha256": "bc987bcfd01a82576e5ba129019edc74d266446d7c3c17d493b61211df2c3a12",
+  "filename": "LumeTask-1.14.1.apk",
+  "path": "/downloads/LumeTask-1.14.1.apk",
+  "size": 12612669,
+  "sha256": "b6d81d336d582d223278d563f06f3a75a89d3a29d47ba5f79f7b8345f24e4cc6",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "计时页支持一键开始空白计时，属性编辑期间仍可停止。",
-    "常用描述可以绑定默认项目，运行中的描述、项目、任务和标签自动保存。",
-    "项目与常用描述支持拖拽排序，历史计时可独立编辑起止日期和时间。"
+    "计时属性面板支持跟手拖拽、回弹与吸附收起，底部计时控制栏保持固定。",
+    "运行中属性编辑器更紧凑，子页面使用平滑过渡并保留历史计时的完整时间编辑。",
+    "更新了标签与属性按钮的深浅色样式，修复子页面切换时的布局重叠。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.14.0",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.14.0/LumeTask-1.14.0.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.14.1",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.14.1/LumeTask-1.14.1.apk"
   }
 }
