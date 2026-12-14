@@ -1,22 +1,23 @@
 {
   "schema": 1,
-  "version": "1.13.2",
-  "versionCode": 23,
-  "publishedAt": "2026-12-12",
+  "version": "1.14.0",
+  "versionCode": 24,
+  "publishedAt": "2026-12-14",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.13.2.apk",
-  "path": "/downloads/LumeTask-1.13.2.apk",
-  "size": 12514365,
-  "sha256": "c7fdd126eebb7435b9f068c2653293b2de172c3dc3852b7b80bc4808ff2bbd4f",
+  "filename": "LumeTask-1.14.0.apk",
+  "path": "/downloads/LumeTask-1.14.0.apk",
+  "size": 12579901,
+  "sha256": "bc987bcfd01a82576e5ba129019edc74d266446d7c3c17d493b61211df2c3a12",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "计时分析的「一天的开始时间」改为单列紧凑滚轮，支持惯性吸附与跨午夜循环。",
-    "应用只提交最终吸附的整点；取消、遮罩或系统返回会丢弃临时选择。"
+    "计时页支持一键开始空白计时，属性编辑期间仍可停止。",
+    "常用描述可以绑定默认项目，运行中的描述、项目、任务和标签自动保存。",
+    "项目与常用描述支持拖拽排序，历史计时可独立编辑起止日期和时间。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.13.2",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.13.2/LumeTask-1.13.2.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.14.0",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.14.0/LumeTask-1.14.0.apk"
   }
 }
