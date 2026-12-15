@@ -1,23 +1,22 @@
 {
   "schema": 1,
-  "version": "1.15.1",
-  "versionCode": 27,
+  "version": "1.15.2",
+  "versionCode": 28,
   "publishedAt": "2026-12-16",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.15.1.apk",
-  "path": "/downloads/LumeTask-1.15.1.apk",
-  "size": 12629053,
-  "sha256": "3523d18a8df828a7277dbde7fc2dbd071ec8ab349fb16ab06024cabadafaa1ae",
+  "filename": "LumeTask-1.15.2.apk",
+  "path": "/downloads/LumeTask-1.15.2.apk",
+  "size": 12596285,
+  "sha256": "b2ad5fdc628248372152c8c2bf73f8a4c6f65ed84aa44335c2ee6de3169b59d3",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "计时趋势和时间节律支持多选活动，累计计时会合并重叠时段。",
-    "统计页统一使用实心小三角，活动选择窗通过底色高亮选中项。",
-    "计时面板支持从正文下拉收起，拖动和回弹方式与活动选择窗一致。"
+    "看板和四象限共用任务分组与拖放逻辑，原有操作保持不变。",
+    "计时统计按标签汇总时减少重复查找。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.15.1",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.15.1/LumeTask-1.15.1.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.15.2",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.15.2/LumeTask-1.15.2.apk"
   }
 }
