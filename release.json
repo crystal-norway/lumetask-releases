@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "version": "1.16.0",
-  "versionCode": 30,
+  "version": "1.17.0",
+  "versionCode": 31,
   "publishedAt": "2026-12-19",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.16.0.apk",
-  "path": "/downloads/LumeTask-1.16.0.apk",
-  "size": 12563517,
-  "sha256": "3a23ed185ce1414c4082a0e1c52cc988cfa5a9a7efda64a56bddbf7ef5847457",
+  "filename": "LumeTask-1.17.0.apk",
+  "path": "/downloads/LumeTask-1.17.0.apk",
+  "size": 12596285,
+  "sha256": "a1af724c7dd0e6c73b464e055d2a3af38bfaf44884d927a452a6f8b193ce054c",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "长按文件夹标题即可拖动排序，默认展开层级可在设置的偏好中调整。",
-    "截止日期旁显示剩余或逾期天数。左滑「已完成」可在右侧看到「全部删除」。"
+    "设置首页重新分组，可直接导出任务和计时。偏好页新增主题预览，当前视图和展开层级一目了然。",
+    "优化账号、数据管理和桌面快捷功能布局，窄屏大字模式下选项自动换行排列。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.16.0",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.16.0/LumeTask-1.16.0.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.17.0",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.17.0/LumeTask-1.17.0.apk"
   }
 }
