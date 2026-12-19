@@ -1,21 +1,22 @@
 {
   "schema": 1,
-  "version": "1.15.3",
-  "versionCode": 29,
-  "publishedAt": "2026-12-18",
+  "version": "1.16.0",
+  "versionCode": 30,
+  "publishedAt": "2026-12-19",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.15.3.apk",
-  "path": "/downloads/LumeTask-1.15.3.apk",
+  "filename": "LumeTask-1.16.0.apk",
+  "path": "/downloads/LumeTask-1.16.0.apk",
   "size": 12563517,
-  "sha256": "a6b097fac0f05f3bc8f23795b08fa94855ff47014c1cce965417373ef1ec63b7",
+  "sha256": "3a23ed185ce1414c4082a0e1c52cc988cfa5a9a7efda64a56bddbf7ef5847457",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "编辑正在进行的计时或历史时间块时，光标默认位于描述末尾，可直接追加文字。"
+    "长按文件夹标题即可拖动排序，默认展开层级可在设置的偏好中调整。",
+    "截止日期旁显示剩余或逾期天数。左滑「已完成」可在右侧看到「全部删除」。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.15.3",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.15.3/LumeTask-1.15.3.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.16.0",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.16.0/LumeTask-1.16.0.apk"
   }
 }
