@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "version": "1.17.1",
-  "versionCode": 32,
+  "version": "1.17.2",
+  "versionCode": 33,
   "publishedAt": "2026-12-19",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.17.1.apk",
-  "path": "/downloads/LumeTask-1.17.1.apk",
-  "size": 12596285,
-  "sha256": "b89a9b207c9555210fafa5469c38d142faf209ea2cac2829070c15e140b8a475",
+  "filename": "LumeTask-1.17.2.apk",
+  "path": "/downloads/LumeTask-1.17.2.apk",
+  "size": 12612669,
+  "sha256": "98eedd8203df250f357a7ed683284cdeaeba2c51d22ca7865182430656663ca5",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "侧栏顶部新增关闭按钮，设置入口移到首位。",
-    "任务、同步和导出按用途分组，侧栏适配窄屏及大字体。"
+    "侧栏改用单色图标并高亮当前页面，设置、关于和账号入口移至底部。",
+    "侧栏可展开文件夹并进入任务列表，沿用任务页的文件夹排序。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.17.1",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.17.1/LumeTask-1.17.1.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.17.2",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.17.2/LumeTask-1.17.2.apk"
   }
 }
