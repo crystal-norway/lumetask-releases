@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "version": "1.17.2",
-  "versionCode": 33,
-  "publishedAt": "2026-12-19",
+  "version": "1.17.3",
+  "versionCode": 34,
+  "publishedAt": "2026-12-27",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.17.2.apk",
-  "path": "/downloads/LumeTask-1.17.2.apk",
-  "size": 12612669,
-  "sha256": "98eedd8203df250f357a7ed683284cdeaeba2c51d22ca7865182430656663ca5",
+  "filename": "LumeTask-1.17.3.apk",
+  "path": "/downloads/LumeTask-1.17.3.apk",
+  "size": 12629053,
+  "sha256": "b088f85cc5e4d07c3a6491bfd71dec8972d4020b88eb6e83c023436a50a325c7",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "侧栏改用单色图标并高亮当前页面，设置、关于和账号入口移至底部。",
-    "侧栏可展开文件夹并进入任务列表，沿用任务页的文件夹排序。"
+    "计时分析四页改版，趋势图使用右侧刻度，项目分配以圆环和三列表格展示。",
+    "项目名称保留原文与 Emoji，热力图下方集中显示日均、活动天数等指标。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.17.2",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.17.2/LumeTask-1.17.2.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.17.3",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.17.3/LumeTask-1.17.3.apk"
   }
 }
