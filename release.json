@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "version": "1.17.3",
-  "versionCode": 34,
+  "version": "1.18.0",
+  "versionCode": 35,
   "publishedAt": "2026-12-27",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.17.3.apk",
-  "path": "/downloads/LumeTask-1.17.3.apk",
-  "size": 12629053,
-  "sha256": "b088f85cc5e4d07c3a6491bfd71dec8972d4020b88eb6e83c023436a50a325c7",
+  "filename": "LumeTask-1.18.0.apk",
+  "path": "/downloads/LumeTask-1.18.0.apk",
+  "size": 12661821,
+  "sha256": "0e92733d0b491026facf4fba1a3cacc72020ae6ae2d51b7b1df7990ea8ab355b",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "计时分析四页改版，趋势图使用右侧刻度，项目分配以圆环和三列表格展示。",
-    "项目名称保留原文与 Emoji，热力图下方集中显示日均、活动天数等指标。"
+    "计时分析新增项目和分类切换，可管理分类并按当前分组查看历史统计。",
+    "活动关联支持选择两个分类，行为转移支持按分类查看前序、后续和完整矩阵。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.17.3",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.17.3/LumeTask-1.17.3.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.18.0",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.18.0/LumeTask-1.18.0.apk"
   }
 }
