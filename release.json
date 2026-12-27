@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "version": "1.18.0",
-  "versionCode": 35,
+  "version": "1.18.1",
+  "versionCode": 36,
   "publishedAt": "2026-12-27",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.18.0.apk",
-  "path": "/downloads/LumeTask-1.18.0.apk",
-  "size": 12661821,
-  "sha256": "0e92733d0b491026facf4fba1a3cacc72020ae6ae2d51b7b1df7990ea8ab355b",
+  "filename": "LumeTask-1.18.1.apk",
+  "path": "/downloads/LumeTask-1.18.1.apk",
+  "size": 12661817,
+  "sha256": "26eaef282589a1efde3f5128f61d1347ccf9172ae782919be0477fce87152a8b",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "计时分析新增项目和分类切换，可管理分类并按当前分组查看历史统计。",
-    "活动关联支持选择两个分类，行为转移支持按分类查看前序、后续和完整矩阵。"
+    "计时分类支持使用项目选色器自由调色，也可直接输入 HEX 色值。",
+    "分类编辑页保留六种快捷色，并显示当前色值。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.18.0",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.18.0/LumeTask-1.18.0.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.18.1",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.18.1/LumeTask-1.18.1.apk"
   }
 }
