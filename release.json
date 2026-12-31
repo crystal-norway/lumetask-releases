@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "version": "1.18.1",
-  "versionCode": 36,
-  "publishedAt": "2026-12-27",
+  "version": "1.18.2",
+  "versionCode": 37,
+  "publishedAt": "2026-12-31",
   "channel": "public-preview",
   "packageName": "com.lumetask.app",
   "minAndroid": "8.0",
-  "filename": "LumeTask-1.18.1.apk",
-  "path": "/downloads/LumeTask-1.18.1.apk",
-  "size": 12661817,
-  "sha256": "26eaef282589a1efde3f5128f61d1347ccf9172ae782919be0477fce87152a8b",
+  "filename": "LumeTask-1.18.2.apk",
+  "path": "/downloads/LumeTask-1.18.2.apk",
+  "size": 12661821,
+  "sha256": "4f2d89888dd64a400d778d5a37ef190be827a154feb993217a22a8e03c8cae4a",
   "certificateSha256": "752f87d6a349c62645d0e8321c568d67ba10964fd5f8fc18eb3ca7feedc39249",
   "notes": [
-    "计时分类支持使用项目选色器自由调色，也可直接输入 HEX 色值。",
-    "分类编辑页保留六种快捷色，并显示当前色值。"
+    "切回应用时自动检查待同步记录，网络或服务短暂异常后可在前台自动重试。",
+    "已收到上传成功回执的操作，恢复同步时只补取云端变更，避免重复上传。"
   ],
   "github": {
-    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.18.1",
-    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.18.1/LumeTask-1.18.1.apk"
+    "page": "https://github.com/crystal-norway/lumetask-releases/releases/tag/v1.18.2",
+    "download": "https://github.com/crystal-norway/lumetask-releases/releases/download/v1.18.2/LumeTask-1.18.2.apk"
   }
 }
